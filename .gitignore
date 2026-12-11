@@ -1,0 +1,16 @@
+# Dependencies and generated output
+**/node_modules/
+Frontend/dist/
+npm-debug.log*
+
+# Local secrets and environment files
+.env
+.env.*
+!.env.example
+backend/.env
+
+# Editor and operating system files
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
